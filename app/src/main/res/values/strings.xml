@@ -1,3 +1,19 @@
 <resources>
-    <string name="app_name">WeatherApp</string>
+    <string name="app_name">Погода</string>
+
+    <string name="search_hint">Введите название города</string>
+    <string name="clear_search">Очистить поиск</string>
+
+    <string name="temperature_label">Температура</string>
+    <string name="wind_speed_label">Ветер</string>
+    <string name="favorite_button">Добавить в избранное</string>
+    <string name="remove_favorite">Удалить из избранного</string>
+
+    <string name="no_cities_found">Города не найдены</string>
+    <string name="no_weather_found">Нет данных о погоде</string>
+    <string name="no_favorites_yet">Нет избранных городов\nНажмите ♥ чтобы добавить</string>
+    <string name="start_typing">Начните вводить название города</string>
+
+    <string name="temperature_unit">%1$.1f°C</string>
+    <string name="wind_speed_unit">%1$.1f км/ч</string>
 </resources>
